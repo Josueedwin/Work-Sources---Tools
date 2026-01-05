@@ -1,5 +1,5 @@
 let 
-    // Pagination Logic: This part handles pagination by making API calls to Airtable with different offsets to retrieve paginated data.
+    // Pagination Logic: This part handles pagination by making API calls to Airtable with different offsets to retrieve paginated data this logic can work in Excel and or Power BI.
     Pagination = List.Skip(
         List.Generate(
             () => [Page_Key = "init", Counter=0], // Initialize page key and counter
